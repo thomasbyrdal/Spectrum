@@ -4,6 +4,8 @@ Native macOS real-time spectrum analyzer. Open `Spectrum.xcodeproj` and run the 
 
 The app listens to a selectable source and draws a live logarithmic spectrum. It does not record audio to disk and does not capture the screen. System and per-app capture use Core Audio Taps; macOS exposes that as Screen Recording permission.
 
+![Side-by-side stereo spectrum](Screenshots/spectrum_sideways.png)
+
 | | |
 | --- | --- |
 | Language | Swift 6 |
