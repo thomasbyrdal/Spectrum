@@ -34,8 +34,7 @@ struct SpectrumDisplayView: View, Equatable {
     }
 }
 
-// This is where the fun happens...
-//
+/// This is where the fun happens...
 struct SpectrumView: View, Equatable {
     let data: SpectrumData
     let configuration: SpectrumConfiguration
